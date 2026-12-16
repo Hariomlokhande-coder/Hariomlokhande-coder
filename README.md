@@ -33,7 +33,7 @@
 
 ## Open Source Contributions
 
-I actively contribute to open source Java projects. Selected pull requests:
+I actively contribute bug fixes and tests to open source Java projects, with 10 pull requests merged so far. Selected pull requests:
 
 | Project | Contribution | Status |
 |---|---|---|
