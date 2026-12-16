@@ -54,7 +54,7 @@ I actively contribute bug fixes and tests to open source Java projects, with 10 
 
 - Deepening Java backend, system design and distributed systems
 - Solving DSA daily ([Striver's A2Z in C++](https://github.com/Hariomlokhande-coder/Strivers-A2Z-DSA-Cpp))
-- Contributing to open source (Apache ShardingSphere, DBeaver, Kestra, QuestDB, HertzBeat, Stirling-PDF)
+- Contributing to open source (Apache ShardingSphere, DBeaver, Kestra, HertzBeat, Stirling-PDF), with QuestDB and TenantLayer pull requests in review
 
 ## GitHub Stats
 
