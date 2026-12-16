@@ -18,7 +18,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [ChatApp](https://github.com/Hariomlokhande-coder/ChatApp) | Real-time chat with groups, presence and JWT auth with refresh tokens | C#, .NET 8, SignalR, Angular, SQL Server |
-| [Identity-and-Access-Management](https://github.com/Hariomlokhande-coder/Identity-and-Access-Management) | Authentication, authorization and RBAC service | Java, Spring Boot |
+| [iam-platform](https://github.com/Hariomlokhande-coder/iam-platform) | Authentication, authorization and RBAC service | Java, Spring Boot |
 | [Fake-Payment-Screenshot-Detector](https://github.com/Hariomlokhande-coder/Fake-Payment-Screenshot-Detector) | Detects fake payment screenshots with ML + OCR | Python, Flask, MongoDB |
 | [Banking-Portal](https://github.com/Hariomlokhande-coder/Banking-Portal) | Banking API with JWT + OTP auth, accounts and transactions | Java, Spring Boot, Docker |
 | [shardingsphere](https://github.com/apache/shardingsphere) | Apache ShardingSphere (distributed SQL). I contribute fixes upstream, see Open Source Contributions below | Java |
