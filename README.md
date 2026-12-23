@@ -52,7 +52,7 @@ I actively contribute bug fixes and tests to open source Java projects, with 10 
 
 ## Currently
 
-- Deepening Java backend, system design and distributed systems
+- Deepening Java backend, system design and distributed systems.
 - Solving DSA daily ([Striver's A2Z in C++](https://github.com/Hariomlokhande-coder/Strivers-A2Z-DSA-Cpp))
 - Contributing to open source and always open to contribute(Apache ShardingSphere, DBeaver, Kestra, HertzBeat, Stirling-PDF), with QuestDB and TenantLayer pull requests in review
 
